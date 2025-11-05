@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset schemaLocation="https://www.sitemaps.org/schemas/sitemap/0.9 ">
+    <url>
+        <loc>new-resume-update.html</loc>
+        <lastmod>2025-02-06</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1</priority>
+    </url>
+    <url>
+        <loc>exper.html</loc>
+        <lastmod>2025-02-06</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>education.html</loc>
+        <lastmod>2025-02-06</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>skills.html</loc>
+        <lastmod>2025-02-06</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>cer.html</loc>
+        <lastmod>2025-02-06</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>credits.html</loc>
+        <lastmod>2025-02-06</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.5</priority>
+    </url>
+
+</urlset>

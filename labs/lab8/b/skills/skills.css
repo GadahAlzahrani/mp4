@@ -1,0 +1,182 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+
+body{
+    margin: auto;
+    text-align: center;
+}
+#page-wrapper {
+    width: 80%;
+    background-color: #FFF2F2;
+    margin: auto;
+}
+
+
+
+
+header {
+    background-color: #3B5249;
+    color: white;
+    text-align: left;
+}
+
+
+h1 {
+    font-size: 10vw;
+}
+
+
+header p {
+    font-size: 6vw;
+    padding-bottom: 20px;
+}
+
+
+
+
+#container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+
+
+}
+
+
+
+
+#container nav {
+    width: 30%;
+    background-color: #519872;
+}
+
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+
+nav li {
+    list-style: none;
+    background-color: #519872;
+    padding: 2vw;
+    font-size: calc(2px + 2vw);
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+#container main {
+    width: 70%;
+    padding: 5%;
+}
+
+
+h2 {
+    font-size: 4vw;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+
+
+
+table {
+    width: 90%;
+    margin: auto;
+    margin-top: 10%;
+    font-size: calc(2px + 1.5vw);
+    text-align: center;
+    border-collapse: collapse;
+}
+
+
+th, td {
+    padding: 3%;
+    border: 4px solid #382933;
+    text-align: center;
+}
+
+
+th {
+    background-color: #A4B494;
+    font-weight: bold;
+}
+
+
+
+
+footer {
+    font-size: calc(2px + 3vw);
+    background-color: #3B5249;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+
+
+
+@media screen and (max-width: 750px) {
+    #container {
+        flex-direction: column;
+    }
+
+
+    nav {
+        margin: 0 auto;
+        width: 100%;
+
+
+    }
+    header{
+        text-align: center;
+    }
+
+
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding: 0;
+    }
+
+
+    nav li {
+        display: inline-block;
+        font-size: calc(5px + 2vw);
+        padding: 2%;
+    }
+
+
+    #container main {
+        height: 78vh;
+        width: 90%;
+        margin: auto;
+    }
+
+
+    table {
+        width: 100%;
+    }
+
+
+    footer {
+        font-size: calc(2px + 3vw);
+    }
+}

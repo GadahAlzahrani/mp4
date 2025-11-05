@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Riyadh | Hometowns</title>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Riyadh, Saudi Arabia</h1>
+    <p>A modern city rooted in rich culture and history.</p>
+</header>
+
+<nav>
+    <p>
+        <a href="home.html">Home</a>
+        <a href="riyadh.html">Riyadh 1</a>
+        <a href="xx2.html">Hometown 2</a>
+        <a href="xx3.html">Hometown 3</a>
+        <a href="xx4.html">Hometown 4</a>
+    </p>
+</nav>
+
+<main>
+    <div>
+        <h2>About Riyadh</h2>
+        <p>The capital and largest city of the Kingdom of Saudi Arabia, a hub for business, culture, and creativity, housing a unique blend of modern skyscrapers and historical landmarks that reflect its rich heritage while embracing innovation.  </p>
+        <img src="../src/riyadh.jpg" alt="Riyadh skyline" width="500">
+        <img src="../src/alulaa.jpg" alt="Alula" width="500">
+        <img src="../src/palm.jpg" alt="Palm trees" width="500">
+
+    </div>
+
+    <div>
+        <h2>Riyadh Through Time</h2>
+        <button onclick="prev()"><-</button>
+        <button onclick="next()">-></button>
+        <p id="historyEvent"></p>
+    </div>
+
+    <div>
+        <h2>Quick Facts</h2>
+        <ul>
+            <li>Population: Over 7 million</li>
+            <li>Language: Arabic</li>
+            <li>Currency: Saudi Riyal (SAR)</li>
+            <li>Famous for: Vision 2030, dates, heritage sites</li>
+            <li>Climate: Hot and sunny in summer, cold and rainy in winter</li>
+            <li>Transport: Metro system and major highways</li>
+            <li>Food: Known for Kabsa, Jareesh, and Arabic coffee</li>
+            <li>Landmarks: Kingdom Tower, Al Faisaliah, Diriyah</li>
+        </ul>
+    </div>
+
+    <div>
+
+        <h2>How are you feeling?</h2>
+        <select id="mood">
+            <option value="adventurous">Adventurous</option>
+            <option value="chill">Chill</option>
+            <option value="hungry">Hungry</option>
+            <option value="social">Social</option>
+            <option value="curious">Curious</option>
+            <option value="lazy">Lazy</option>
+        </select>
+        <button onclick="suggestByMood()">Tell Me!</button>
+        <p id="moodResult"></p>
+    </div>
+
+    <div>
+        <h1><a href="Explore.html">Explore Riyadh</a></h1>
+        <hr>
+    </div>
+</main>
+
+
+<footer>
+        <p>All rights reserved &#169; <a href="../credits.html">Credits</a></p>
+</footer>
+
+<script src="history.js"></script>
+<script src="fun.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,229 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+
+
+
+body{
+    margin: auto;
+    text-align: center;
+}
+
+
+#page-wrapper {
+    width: 80%;
+    margin: auto;
+    background-color: #FFF2F2;
+}
+
+
+
+
+header {
+    background-color: #2D336B;
+    color: white;
+    text-align: left;
+
+
+}
+
+
+h1 {
+    font-size: 10vw;
+}
+
+
+header p {
+    font-size: 6vw;
+    padding-bottom: 20px;
+}
+
+
+
+
+#container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    visibility: hidden;
+
+
+}
+
+
+
+
+#container nav {
+    width: 30%;
+    background-color: #A9B5DF;
+}
+
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+
+nav li {
+    list-style: none;
+    background-color: #A9B5DF;
+    padding: 2vw;
+    font-size: calc(2px + 2vw);
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+#container main {
+    width: 70%;
+    padding: 5%;
+    text-align: center;
+}
+
+
+h2 {
+    font-size: 4vw;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+
+
+
+#content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
+img {
+    max-width: 80%;
+    height: auto;
+}
+
+
+main p {
+    font-size: calc(2px + 2vw);
+    text-align: center;
+}
+
+
+
+
+footer {
+    font-size: calc(2px + 3vw);
+    background-color: #2D336B;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+
+#question {
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    background-color: #2D336B;
+}
+
+label {
+    font-size: calc(8px + 2vw);
+    color: white;
+    font-family: cursive;
+    margin-right: 5%;
+    margin-left: auto;
+}
+
+
+input {
+    font-size: calc(2px + 2vw);
+    padding: 1% 1.5%;
+    border: 1px solid #ccc;
+    max-width: 20vw;
+}
+
+button {
+    font-size: calc(8px + 2vw);
+    padding: 1% 5%;
+    background-color: #263675;
+    margin-left: 5%;
+    color: white;
+    margin-right:auto;
+}
+
+
+
+@media screen and (max-width: 750px) {
+    #container {
+        flex-direction: column;
+    }
+
+
+    header{
+        text-align: center;
+    }
+    nav {
+        width: 100%;
+        margin: auto;
+    }
+
+
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding: 0;
+    }
+
+
+    nav li {
+        display: inline-block;
+        font-size: calc(5px + 2vw);
+        padding: 2%;
+    }
+
+
+    #container main {
+        width: 90%;
+        margin: auto;
+
+
+    }
+
+    img {
+        max-width: 90%;
+    }
+
+
+    footer {
+        font-size: calc(2px + 3vw);
+    }
+
+
+    label {
+        font-size: calc(6px + 1vw);
+    }
+
+    button {
+        font-size: calc(3px + 1vw);
+    }
+
+    input{
+        font-size: calc(3px + 1vw);
+    }
+}

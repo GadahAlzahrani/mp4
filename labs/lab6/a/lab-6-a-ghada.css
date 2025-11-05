@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+
+}
+
+main {
+    background-color: #2b668a;
+}
+
+div {
+    margin: auto;
+    background-color: #f3b9b9;
+    text-align: center;
+    padding: 20px;
+}
+
+header {
+
+    background-color: #102168;
+}
+
+header h1 {
+    color: white;
+}
+
+
+
+nav {
+    background-color: #0f3855;
+    padding-left: 0;
+
+}
+
+nav li {
+    display: inline;
+    margin: 40px;
+
+}
+
+
+main p {
+    color: #6a1616;
+    border: 10px solid #4f6733;
+}
+
+
+footer {
+    background-color:  #0f3855;
+
+}
